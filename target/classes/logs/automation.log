@@ -1,0 +1,92 @@
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 2 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 10 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 20 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:23:03 INFO  Utils - [TestNG] Running:
+  C:\Users\sipun\AppData\Local\Temp\testng-eclipse-1308164895\testng-customsuite.xml
+
+2025-11-17 11:23:03 INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 7 ms.
+2025-11-17 11:23:40 INFO  TC001_AccountRegistrationTest - *******Starting TC001_AccountRegistrationTest*******
+2025-11-17 11:23:41 INFO  TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-17 11:23:47 INFO  TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-17 11:23:47 INFO  TC001_AccountRegistrationTest - Providing customer details.....
+2025-11-17 11:23:49 INFO  TC001_AccountRegistrationTest - Validating expected message.....
+2025-11-17 11:23:49 INFO  TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest****
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@10667848: 90 ms
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@453d496b: 2 ms
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1f387978: 9 ms
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5cdf39b2: 9 ms
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@cfbc8e8: 7 ms
+2025-11-17 11:23:50 INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3bead518: 0 ms
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 8 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 18 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 1 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 1 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.collectMethodsByGroup() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [Utils] MethodGroupsHelper.sortMethods() took 0 ms.
+2025-11-17 11:32:44 INFO  Utils - [TestNG] Running:
+  C:\Users\sipun\AppData\Local\Temp\testng-eclipse-926091148\testng-customsuite.xml
+
+2025-11-17 11:32:44 INFO  Utils - [Utils] DynamicGraphHelper.createDynamicGraph() took 17 ms.
+2025-11-17 11:33:09 INFO  TC001_AccountRegistrationTest - *******Starting TC001_AccountRegistrationTest*******
+2025-11-17 11:33:09 INFO  TC001_AccountRegistrationTest - Clicked on MyAccount Link
+2025-11-17 11:33:14 INFO  TC001_AccountRegistrationTest - Clicked on Register Link
+2025-11-17 11:33:14 INFO  TC001_AccountRegistrationTest - Providing customer details.....
+2025-11-17 11:33:18 INFO  TC001_AccountRegistrationTest - Validating expected message.....
+2025-11-17 11:33:18 INFO  TC001_AccountRegistrationTest - *****Finished TC001_AccountRegistrationTest****
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.reporters.jq.Main@10667848: 97 ms
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.reporters.FailedReporter@453d496b: 2 ms
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.reporters.XMLReporter@1f387978: 10 ms
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.reporters.EmailableReporter2@5cdf39b2: 8 ms
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.reporters.JUnitReportReporter@cfbc8e8: 8 ms
+2025-11-17 11:33:18 INFO  Utils - [TestNG] Time taken by org.testng.internal.ExitCodeListener@3bead518: 1 ms
