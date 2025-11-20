@@ -4,7 +4,7 @@
 
   <test  name="ChromeTest">
   
-  <parameter name="os" value="Windows"/>
+  <parameter name="os" value="Linux"/>
   <parameter name="browser" value="chrome"/>
     <classes>
       <class name="testCases.TC001_AccountRegistrationTest"/>
@@ -13,8 +13,8 @@
   
   <test  name="Edgetest">
   
-  <parameter name="os" value="Windows"/>
-  <parameter name="browser" value="edge"/>
+  <parameter name="os" value="Linux"/>
+  <parameter name="browser" value="firefox"/>
     <classes>
       <class name="testCases.TC001_AccountRegistrationTest"/>
     </classes>

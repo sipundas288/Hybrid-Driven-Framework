@@ -63,6 +63,12 @@ public class BaseClass {
 			{
 				capabilities.setPlatform(Platform.MAC);
 			}
+			else if (os.equalsIgnoreCase("linux"))
+			{
+				capabilities.setPlatform(Platform.LINUX);
+			}
+			
+			
 			else
 			{
 				System.out.println("No matching os");
@@ -74,10 +80,11 @@ public class BaseClass {
 			{
 			case "chrome": capabilities.setBrowserName("chrome"); break;
 			case "edge": capabilities.setBrowserName("MicrosoftEdge"); break;
+			case "firefox": capabilities.setBrowserName("firefox"); break;
 			default: System.out.println("No matching browser"); return;
 			}
 			
-			driver=new RemoteWebDriver(new URL(" http://192.168.31.133:4444/wd/hub"),capabilities);
+			driver=new RemoteWebDriver(new URL(" http://localhost:4444/wd/hub"),capabilities);
 		}
 		if(p.getProperty("execution_env").equalsIgnoreCase("local"))
 		{
@@ -132,7 +139,7 @@ public class BaseClass {
 		String timeStamp = new SimpleDateFormat("yyyyMMddhhmmss").format(new Date());
 		TakesScreenshot takesScreenshot = (TakesScreenshot) driver;
 		File source = takesScreenshot.getScreenshotAs(OutputType.FILE);
-		String destination = System.getProperty("user.dir") + "\\screenshots\\" + tname + "_" + timeStamp + ".png";
+		String destination = System.getProperty("user.dir") + "C:\\cucumber\\OpenCart\\screenshots" + tname + "_" + timeStamp + ".png";
 
 		try {
 			FileUtils.copyFile(source, new File(destination));
